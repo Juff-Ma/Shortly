@@ -6,6 +6,15 @@
 		"Path": null
 	}
   ],
+  "Database":
+  {
+		"Engine": "SQLite",
+		"DataSource": null
+  },
+  "Events":
+  {
+	    "Type": "local"
+  },
   "Logging": {
     "LogLevel": {
       "Default": "Debug",

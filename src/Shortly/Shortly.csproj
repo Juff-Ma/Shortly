@@ -8,6 +8,9 @@
     <!--PublishAot>true</PublishAot-->
     <IsAotCompatible>true</IsAotCompatible>
     <InvariantGlobalization>true</InvariantGlobalization>
+
+    <Features>$(Features);runtime-async=on</Features>
+    <UseRuntimeAsync>true</UseRuntimeAsync>
   </PropertyGroup>
 
   <PropertyGroup>

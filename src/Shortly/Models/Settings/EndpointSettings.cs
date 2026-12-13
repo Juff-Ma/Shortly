@@ -1,6 +1,6 @@
 ﻿namespace Shortly.Models.Settings;
 
-public sealed class EndpointSettings
+internal sealed class EndpointSettings
 {
     // By default, accept all domains
     public string Host { get; set; } = "*";

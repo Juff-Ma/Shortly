@@ -9,4 +9,6 @@ namespace Shortly.Models;
 /// </summary>
 [JsonSerializable(typeof(EndpointSettings))]
 [JsonSerializable(typeof(List<EndpointSettings>))]
+[JsonSerializable(typeof(DatabaseSettings))]
+[JsonSerializable(typeof(EventSettings))]
 internal partial class AppSerializerContext : JsonSerializerContext;
